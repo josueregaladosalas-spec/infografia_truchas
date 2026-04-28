@@ -1,0 +1,39 @@
+# Infografía Interactiva: Vermicultura en la Crianza de Truchas 🐟🪱
+
+Este proyecto es una herramienta visual interactiva desarrollada para comunicar los beneficios de la **vermicultura** como alternativa sostenible en la acuicultura. El sistema utiliza un modelo de **economía circular** para optimizar la producción de truchas, reducir costos y mitigar el impacto ambiental.
+
+## 🚀 Concepto: Letras Funcionales
+La infografía utiliza un sistema de navegación alfabética donde cada letra cumple una función específica dentro del ciclo de producción, vinculando conceptos técnicos con su representación visual (Iconos SVG).
+
+### Diccionario de Funciones:
+* **[B] Beneficio:** Representado por `BENEFICIO.svg`. Enfocado en el ahorro económico del **30-40%**.
+* **[C] Carga:** Representado por `carretilla (1)-convertido-de-png.svg`. Inicio del proceso con la recolección de residuos.
+* **[E] Economía:** Representado por `ECONOMIA CIRUCULAR.svg`. Símbolo del flujo cerrado de nutrientes.
+* **[G] Gestión:** Representado por `granjero.svg`. El manejo humano y técnico del sistema.
+* **[I] Impacto:** Representado por `gota-de-agua.svg`. Referente a la reducción de contaminantes (N y P).
+* **[L] Lombriz:** Representado por `lombriz.svg`. El motor biológico (*Eisenia fetida*).
+* **[P] Proteína:** Representado por `proteina.svg`. Resalta el valor nutricional del **54.6% - 62.2%**.
+* **[R] Residuos:** Representado por `compost-convertido-de-png.svg`. Materia prima orgánica.
+* **[T] Trucha:** Representado por `trucha .svg`. El producto final y objetivo del sistema.
+* **[V] Valor Sostenible:** Representado por `compostable-convertido-de-png.svg`. Certificación de sostenibilidad.
+
+## 📊 Gráficos Estadísticos Incluidos
+El proyecto incluye un gráfico de barras interactivo que compara:
+1.  **Proteína de Lombriz:** 62.2% (Máximo potencial detectado).
+2.  **Alimento Comercial:** 38% (Promedio de la industria).
+
+
+
+## 🛠️ Requisitos Técnicos
+Para visualizar la infografía correctamente, asegúrese de:
+1.  Mantener el archivo `infografia.html` en la misma carpeta que los archivos `.svg`.
+2.  Utilizar un navegador moderno (Chrome, Firefox, Edge o Safari).
+3.  No se requieren librerías externas (Zero Frameworks).
+
+## 📄 Referencia Científica (APA 7.0)
+> Stanford University Open Virtual Assistant Lab. (2024). *Analysis of trout farming in ponds using vermiculture as sustainable feed, focusing on growth, efficiency, and environmental impact*. Recuperado de https://storm.genie.stanford.edu/article/1570905
+
+---
+**Curso:** Infografía  
+**Institución:** Universidad Tecnológica del Perú (UTP)  
+**Josue Regalado* | 2026

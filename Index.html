@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Vermicultura y Truchicultura</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1B4332;
+            --secondary: #0077B6;
+            --accent: #BC6C25;
+            --bg: #f8faf9;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Roboto', sans-serif; background-color: var(--bg); color: #333; }
+
+        header { 
+            background: var(--primary); 
+            color: var(--white); 
+            padding: 50px 20px; 
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+
+        /* SECCIÓN GRÁFICO ESTADÍSTICO */
+        .chart-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .chart-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            height: 250px;
+            margin: 30px 0;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .bar-group { display: flex; flex-direction: column; align-items: center; width: 35%; }
+        
+        .bar { 
+            width: 100%; 
+            border-radius: 8px 8px 0 0; 
+            position: relative; 
+            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .bar:hover { filter: brightness(1.1); cursor: help; }
+
+        .bar-value { position: absolute; top: -30px; width: 100%; font-weight: bold; color: var(--primary); }
+        .bar-label { margin-top: 15px; font-weight: bold; font-family: 'Montserrat'; font-size: 0.9rem; }
+
+        /* GRID DE LETRAS FUNCIONALES */
+        .alphabet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .letter-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: 0.3s ease;
+        }
+
+        .letter-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .func-letter {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        .icon-box img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+            object-fit: contain;
+        }
+
+        .letter-card h3 { color: var(--primary); font-size: 1rem; text-transform: uppercase; margin-bottom: 5px; }
+        .letter-card p { font-size: 0.85rem; color: #666; }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Gestión Sostenible de la Trucha</h1>
+    <p>Innovación mediante Vermicultura y Economía Circular</p>
+</header>
+
+<div class="container">
+
+    <section class="chart-card">
+        <h2>Eficiencia Nutricional: Contenido Proteico</h2>
+        <p>Comparativa de proteína bruta (Base Seca)</p>
+        
+        <div class="chart-container">
+            <div class="bar-group">
+                <div class="bar" style="height: 62%; background: var(--accent);">
+                    <span class="bar-value">62.2%</span>
+                </div>
+                <p class="bar-label">Lombriz (E. fetida)</p>
+            </div>
+            <div class="bar-group">
+                <div class="bar" style="height: 38%; background: var(--secondary);">
+                    <span class="bar-value">38.0%</span>
+                </div>
+                <p class="bar-label">Dieta Comercial</p>
+            </div>
+        </div>
+        <p style="font-style: italic; font-size: 0.8rem;">Fuente: Stanford University Open Virtual Assistant Lab (2024)</p>
+    </section>
+
+    <div class="alphabet-grid">
+        
+        <div class="letter-card">
+            <span class="func-letter">B</span>
+            <div class="icon-box"><img src="BENEFICIO.svg" alt="Beneficio"></div>
+            <h3>Beneficio</h3>
+            <p>Ahorro económico del 30-40%.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">C</span>
+            <div class="icon-box"><img src="carretilla (1)-convertido-de-png.svg" alt="Recolección"></div>
+            <h3>Carga</h3>
+            <p>Recolección de residuos orgánicos.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">E</span>
+            <div class="icon-box"><img src="ECONOMIA CIRUCULAR.svg" alt="Economía"></div>
+            <h3>Economía</h3>
+            <p>Sistema de reciclaje de nutrientes.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">G</span>
+            <div class="icon-box"><img src="granjero.svg" alt="Gestión"></div>
+            <h3>Gestión</h3>
+            <p>Intervención y manejo humano.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">I</span>
+            <div class="icon-box"><img src="gota-de-agua.svg" alt="Agua"></div>
+            <h3>Impacto</h3>
+            <p>Reducción de contaminantes hídricos.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">L</span>
+            <div class="icon-box"><img src="lombriz.svg" alt="Lombriz"></div>
+            <h3>Lombriz</h3>
+            <p>Motor biológico de transformación.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">P</span>
+            <div class="icon-box"><img src="proteina.svg" alt="Proteína"></div>
+            <h3>Proteína</h3>
+            <p>Alto valor biológico para el pez.</p>
+        </div>
+
+        <div class="letter-card">
+            <span class="func-letter">T</span>
+            <div class="icon-box"><img src="trucha .svg" alt="Trucha"></div>
+            <h3>Trucha</h3>
+            <p>Resultado final de alta eficiencia.</p>
+        </div>
+
+    </div>
+</div>
+
+<footer style="padding: 40px; text-align: center; color: #888; font-size: 0.8rem;">
+    © 2026 Regalado.Josue - Referencia: Stanford University Open Virtual Assistant Lab.
+</footer>
+
+</body>
+</html>
